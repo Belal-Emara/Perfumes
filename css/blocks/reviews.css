@@ -1,0 +1,113 @@
+.reviews{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px ;
+    margin: 80px auto;
+     z-index: -1 ;
+     /* width: ; */
+}
+
+.reviews__title{
+    font-size:6rem ;
+    font-weight: 1200;
+    text-decoration: underline var(--secondry-color);
+   
+}
+
+.review__list{
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px ;
+}
+.review{
+    list-style-type: "";
+    width: 400px;
+    height: max-content ;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: white; 
+    padding: 10px;
+    gap: 50px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 15px var(--hover-shadow);
+
+}
+.review__photo{
+    width: 75px;
+    height: 105px;
+    overflow: hidden;
+    border-radius:500%;
+    flex: 1
+}
+
+.review__img1{ transform: translate(-50px,-50px)  scale(0.9);}
+.review__img2{ transform: translate(-68px,-100px)  scale(0.45);}
+.review__img3{ transform: translate(-55px,-50px)  scale(0.9);}
+.review__img4{ transform: translate(-240px,-445px)  scale(0.6);}
+.review__img5{ transform: translate(-45px,-95px)  scale(0.55);}
+.review__img6{ transform: translate(-82px,-120px)  scale(1);}
+
+.review__content{
+    flex: 2 ;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* align-items: center; */
+    text-align: left;
+}
+
+.review__content > .name {
+    font-size: 2rem;
+    /* align-self: flex-start; */
+}
+.review__content > .opinion{
+    font-size: 20px;
+    
+}
+
+@media(max-width: 900px){
+    .reviews__title{
+        font-size: 4rem;
+    }
+    .reviews{
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media(max-width: 610px){
+    
+    .reviews__title{
+        font-size: 2.5rem;
+    }
+    .review{
+        width: 320px ;
+    }
+    .review__photo{
+    width: 20px;
+    height: 80px;
+}   
+
+.review__content > .name {
+    font-size: 1.5rem;
+}
+.review__content > .opinion{
+    font-size: 16px;
+    
+}
+
+.review__img1{ transform: translate(-60px,-70px)  scale(0.7);}
+.review__img2{ transform: translate(-83px,-115px)  scale(0.35);}
+.review__img4{ transform: translate(-250px,-490px)  scale(0.45);}
+.review__img3{ transform: translate(-65px,-70px)  scale(0.75);}
+.review__img5{ transform: translate(-56px,-100px)  scale(0.45);}
+.review__img6{ transform: translate(-85px,-130px)  scale(0.8);}
+
+
+}
+

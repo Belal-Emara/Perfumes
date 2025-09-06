@@ -1,0 +1,9 @@
+@import url(base/reset.css);
+@import url(base/variables.css);
+@import url(blocks/navbar.css);
+@import url(blocks/hero.css);
+@import url(blocks/posts.css);
+@import url(blocks/products.css);
+@import url(blocks/reviews.css);
+@import url(blocks/footer.css);
+
